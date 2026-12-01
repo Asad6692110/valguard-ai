@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "rewrites": [{ "source": "/((?!assets/|api/).*)", "destination": "/index.html" }]
+}
